@@ -6,7 +6,7 @@ import { useScrollReveal } from './hooks/useScrollReveal'
 // EDIT ONLY THIS SECTION FOR EACH NEW BUSINESS
 // ==================================================
 
-const BUSINESS_NAME = 'Travis Furniture and Interior Design'
+const BUSINESS_NAME = 'Dynamic Interior Design Ltd'
 
 const BUSINESS = {
   name: BUSINESS_NAME,
