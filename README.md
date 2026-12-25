@@ -1,16 +1,25 @@
-# React + Vite
+# Interior Design Studio: One-Page Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A premium, editorial one-page website for interior design, custom furniture and fitted-kitchen businesses. Built with React 19 and Vite.
 
-Currently, two official plugins are available:
+## Highlights
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Cinematic intro and hero with line-by-line headline reveal and a "Featured project" card
+- Studio section with layered project photography and a rotating monogram badge
+- Services list with a cursor-following image preview (desktop) and inline images (mobile)
+- Editorial 12-column portfolio grid with curtain reveals and a keyboard-accessible lightbox
+- Scroll-driven four-step process timeline, parallax quote band, values grid and FAQ accordion
+- Consultation form with validation that opens a pre-filled WhatsApp message
+- Floating WhatsApp button, scroll progress bar, hide-on-scroll header, full-screen mobile menu
+- Responsive from 320px up; respects `prefers-reduced-motion`; LocalBusiness structured data
 
-## React Compiler
+## Develop
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev      # local development
+npm run build    # production build in dist/
+npm run lint
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+See [CUSTOMIZATION.md](CUSTOMIZATION.md) to adapt the site to a new business in a few minutes.
